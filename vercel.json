@@ -1,0 +1,19 @@
+{
+  "rewrites": [
+    { "source": "/random_insult", "destination": "/api/insult" },
+    { "source": "/random_roast", "destination": "/api/roast" },
+    { "source": "/random_compliment", "destination": "/api/compliment" },
+    { "source": "/random_complement", "destination": "/api/compliment" },
+    { "source": "/docs", "destination": "/index.html" },
+    { "source": "/", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET" }
+      ]
+    }
+  ]
+}
